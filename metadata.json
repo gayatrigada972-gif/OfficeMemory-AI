@@ -1,0 +1,6 @@
+{
+  "name": "OfficeMemory AI",
+  "description": "Your Work Remembers. Your AI Learns. Intelligent workplace productivity agent connecting Microsoft Office workflows with Hindsight persistent AI memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
